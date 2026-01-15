@@ -1,0 +1,73 @@
+* {
+    box-sizing:border-box;
+}
+body {
+    display:flex;
+    background:radial-gradient(orange,yellow,orange);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    justify-content: center;
+}
+
+.messages {
+    border:5px solid black;
+    box-shadow: 0px 0px 60px rgb(0, 0, 74);
+    background:linear-gradient(180deg, rgb(167, 167, 167), rgb(255, 255, 255));
+    border-radius:40px;
+    width:75%;
+    min-width:400px;
+    max-width:800px;
+    margin:10px 10px;
+}
+.message {
+    width:50%;
+    max-width: 350px;
+    border-radius:10px;
+    box-shadow: 4px 4px 0px;
+    border:2px solid black;
+    margin:20px auto;
+}
+
+.left {
+    text-align: left;
+    background-color:#5eb2d6;
+    margin-left:10px;
+    margin-right:auto;
+}
+.right {
+    text-align:right;
+    background-color:#98fb98;
+    margin-right:10px;
+    margin-left:auto;
+}
+.message-name {
+    margin-bottom:0px;
+    padding:0px 10px 0px 10px;
+    margin-top:10px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.message-text {
+    margin:0px auto;
+    padding:10px 10px 5px 10px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+.message-title {
+    text-align:center;
+    background:linear-gradient(90deg, darkslategrey,rgb(73, 121, 121), darkslategrey);
+    color:rgb(0, 0, 0);
+    text-shadow: 1px 1px 5px white;
+    margin-top:0px;
+    border-top-left-radius: 35px;
+    border-top-right-radius: 35px;
+    padding-top:1px;
+    padding-bottom:3px;
+    border-bottom:5px solid black;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+.message:hover {
+    box-shadow: 4px 4px 5px black;
+    transition: scale 1s;
+}
